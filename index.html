@@ -31,7 +31,7 @@ textarea{min-height:110px}
 button{background:#102d48;color:white;padding:14px 22px;border:0;border-radius:7px;font-weight:bold;cursor:pointer}
 footer{text-align:center}
 @media(max-width:600px){nav a{margin:5px 10px 5px 0}.hero{padding:60px 6%}}
-</style>
+.hero .actions,.actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}.hero .btn{background:white;color:#12394a}.hero .btn:first-child{background:#f4c875}.hero h1{max-width:1000px;margin:auto;line-height:1.15}.btn,button{line-height:1.4}.secondary{background:white;color:#102d48;border:1px solid #9babb9}.reach{display:flex;align-items:center;gap:30px;flex-wrap:wrap}.reach p{margin:4px 0}.reach a{color:#07576c}.reach figure{margin:10px 0;text-align:center}.reach svg{display:block}.zh{border-left:3px solid #168093;padding-left:16px}.actions.form-actions{justify-content:flex-start}#demande{max-width:720px}a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #e29c39;outline-offset:2px}@media(max-width:600px){.hero .actions{flex-direction:column}.hero{padding:40px 6%}.btn,button{min-height:44px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}</style>
 </head>
 <body>
 <header>
@@ -47,10 +47,9 @@ footer{text-align:center}
 </header>
 
 <div class="hero" id="accueil">
-<h1>Votre partenaire pour les études et les affaires entre la Chine et l'Afrique</h1>
-<p>Des solutions d'accompagnement pour les étudiants, entrepreneurs et entreprises, avec une attention particulière à la République démocratique du Congo.</p>
-<a class="btn" href="#etudes">Découvrir nos services</a>
-</div>
+<h1>Étudier en Chine, acheter en Chine ou développer un partenariat en RDC</h1>
+<p>Depuis Kinshasa, Afro-Sino Business Bridge Group SARL accompagne vos projets entre la Chine et la RDC.</p>
+<div class="actions"><a class="btn" href="#etudes">Étudier en Chine</a><a class="btn" href="#commerce">Acheter ou expédier depuis la Chine</a><a class="btn" href="#partenariats">Devenir partenaire en RDC<br><span lang="zh">在刚果（金）开展合作</span></a></div></div>
 
 <section id="apropos">
 <h2>Qui sommes-nous ?</h2>
@@ -75,7 +74,7 @@ footer{text-align:center}
 </div>
 </div>
 <p class="notice">Les admissions et les bourses sont décidées par les universités et organismes concernés. Aucune admission ou bourse n'est garantie.</p>
-</section>
+<a class="btn" href="#contact" data-service="Bourse ou admission">Décrire mon projet d’études</a></section>
 
 <section id="commerce">
 <h2>Commerce Chine–Afrique</h2>
@@ -93,61 +92,30 @@ footer{text-align:center}
 <p>Accompagnement des entreprises congolaises et africaines souhaitant développer des relations commerciales avec la Chine.</p>
 </div>
 </div>
-</section>
+<h3>Vous cherchez un moulin à maïs pour Lubumbashi ?</h3><p>Précisez la capacité souhaitée, l’alimentation électrique disponible et la ville de livraison. Ces éléments permettront de comparer les offres des fabricants, le transport, la formation et les pièces de rechange.</p><a class="btn" href="#contact" data-service="Achats ou fret">Préparer une demande de devis</a></section>
 
 <section id="partenariats">
 <h2>Partenariats et coopération</h2>
 <p>Nous recevons les propositions de collaboration et les demandes de mise en relation entre entreprises, fournisseurs, investisseurs et porteurs de projets en RDC, en Chine et en Afrique.</p>
-<a class="btn" href="#contact">Présenter un projet</a>
+<p>Fabricants et partenaires locaux, indiquez votre ville, vos produits ou services et le rôle que vous souhaitez jouer. Nous étudions aussi les propositions concernant Lubumbashi.</p><div class="zh" lang="zh"><h3>与我们合作</h3><p>如果您希望在刚果（金）寻找合作伙伴，欢迎通过微信联系我们。请介绍您的公司、产品或服务，以及您希望开展的合作。</p><a href="#wechat">查看微信二维码</a></div><p><a class="btn" href="#contact" data-service="Partenariat commercial">Présenter un projet de partenariat</a></p>
 </section>
 
 <section id="contact">
 <h2>Contact et demande de renseignements</h2>
-<p>Décrivez votre projet pour préparer une demande à transmettre à notre entreprise.</p>
-<form id="demande">
-<label>Nom ou organisation</label>
-<input id="nom" required placeholder="Votre nom">
-<label>Adresse e-mail</label>
-<input id="email" type="email" required placeholder="Votre adresse e-mail">
-<label>Service recherché</label>
-<select id="service" required>
-<option value="">Sélectionner</option>
-<option>Bourse d'études</option>
-<option>Admission autofinancée</option>
-<option>Études à l'étranger</option>
-<option>Achats en Chine</option>
-<option>Import-export</option>
-<option>Partenariat commercial</option>
-<option>Autre demande</option>
-</select>
-<label>Votre message</label>
-<textarea id="message" required placeholder="Expliquez votre demande"></textarea>
-<button type="submit">Copier ma demande</button>
-<p id="resultat" role="status"></p>
-</form>
-<p>Localisation : Kinshasa, RDC.</p>
-</section>
-
-<footer>
+<div class="reach"><div><p><strong>Juguel MBALA BADILA</strong></p><p><a href="https://wa.me/8615623708723">WhatsApp · +86 156 2370 8723</a></p><p><a href="mailto:juguelmbala37@gmail.com">juguelmbala37@gmail.com</a></p><p>Kinshasa, RDC</p></div><figure id="wechat"><svg width="200" height="200" viewBox="0 0 41 41" role="img" aria-label="QR WeChat de Juguel Mbala Badila" shape-rendering="crispEdges"><rect width="41" height="41" fill="white"/><path d="M4 4h1v1h-1z M5 4h1v1h-1z M6 4h1v1h-1z M7 4h1v1h-1z M8 4h1v1h-1z M9 4h1v1h-1z M10 4h1v1h-1z M12 4h1v1h-1z M18 4h1v1h-1z M20 4h1v1h-1z M21 4h1v1h-1z M22 4h1v1h-1z M23 4h1v1h-1z M25 4h1v1h-1z M27 4h1v1h-1z M30 4h1v1h-1z M31 4h1v1h-1z M32 4h1v1h-1z M33 4h1v1h-1z M34 4h1v1h-1z M35 4h1v1h-1z M36 4h1v1h-1z M4 5h1v1h-1z M10 5h1v1h-1z M16 5h1v1h-1z M20 5h1v1h-1z M21 5h1v1h-1z M23 5h1v1h-1z M25 5h1v1h-1z M26 5h1v1h-1z M30 5h1v1h-1z M36 5h1v1h-1z M4 6h1v1h-1z M6 6h1v1h-1z M7 6h1v1h-1z M8 6h1v1h-1z M10 6h1v1h-1z M15 6h1v1h-1z M17 6h1v1h-1z M23 6h1v1h-1z M24 6h1v1h-1z M25 6h1v1h-1z M30 6h1v1h-1z M32 6h1v1h-1z M33 6h1v1h-1z M34 6h1v1h-1z M36 6h1v1h-1z M4 7h1v1h-1z M6 7h1v1h-1z M7 7h1v1h-1z M8 7h1v1h-1z M10 7h1v1h-1z M12 7h1v1h-1z M18 7h1v1h-1z M19 7h1v1h-1z M21 7h1v1h-1z M22 7h1v1h-1z M23 7h1v1h-1z M24 7h1v1h-1z M27 7h1v1h-1z M28 7h1v1h-1z M30 7h1v1h-1z M32 7h1v1h-1z M33 7h1v1h-1z M34 7h1v1h-1z M36 7h1v1h-1z M4 8h1v1h-1z M6 8h1v1h-1z M7 8h1v1h-1z M8 8h1v1h-1z M10 8h1v1h-1z M12 8h1v1h-1z M13 8h1v1h-1z M17 8h1v1h-1z M18 8h1v1h-1z M21 8h1v1h-1z M22 8h1v1h-1z M23 8h1v1h-1z M24 8h1v1h-1z M25 8h1v1h-1z M26 8h1v1h-1z M27 8h1v1h-1z M28 8h1v1h-1z M30 8h1v1h-1z M32 8h1v1h-1z M33 8h1v1h-1z M34 8h1v1h-1z M36 8h1v1h-1z M4 9h1v1h-1z M10 9h1v1h-1z M12 9h1v1h-1z M13 9h1v1h-1z M14 9h1v1h-1z M15 9h1v1h-1z M18 9h1v1h-1z M20 9h1v1h-1z M23 9h1v1h-1z M30 9h1v1h-1z M36 9h1v1h-1z M4 10h1v1h-1z M5 10h1v1h-1z M6 10h1v1h-1z M7 10h1v1h-1z M8 10h1v1h-1z M9 10h1v1h-1z M10 10h1v1h-1z M12 10h1v1h-1z M14 10h1v1h-1z M16 10h1v1h-1z M18 10h1v1h-1z M20 10h1v1h-1z M22 10h1v1h-1z M24 10h1v1h-1z M26 10h1v1h-1z M28 10h1v1h-1z M30 10h1v1h-1z M31 10h1v1h-1z M32 10h1v1h-1z M33 10h1v1h-1z M34 10h1v1h-1z M35 10h1v1h-1z M36 10h1v1h-1z M12 11h1v1h-1z M13 11h1v1h-1z M14 11h1v1h-1z M15 11h1v1h-1z M19 11h1v1h-1z M20 11h1v1h-1z M21 11h1v1h-1z M22 11h1v1h-1z M25 11h1v1h-1z M26 11h1v1h-1z M28 11h1v1h-1z M4 12h1v1h-1z M8 12h1v1h-1z M10 12h1v1h-1z M11 12h1v1h-1z M12 12h1v1h-1z M14 12h1v1h-1z M15 12h1v1h-1z M20 12h1v1h-1z M23 12h1v1h-1z M24 12h1v1h-1z M25 12h1v1h-1z M26 12h1v1h-1z M27 12h1v1h-1z M28 12h1v1h-1z M29 12h1v1h-1z M30 12h1v1h-1z M31 12h1v1h-1z M32 12h1v1h-1z M33 12h1v1h-1z M36 12h1v1h-1z M4 13h1v1h-1z M7 13h1v1h-1z M8 13h1v1h-1z M9 13h1v1h-1z M11 13h1v1h-1z M13 13h1v1h-1z M17 13h1v1h-1z M19 13h1v1h-1z M20 13h1v1h-1z M22 13h1v1h-1z M24 13h1v1h-1z M27 13h1v1h-1z M29 13h1v1h-1z M33 13h1v1h-1z M34 13h1v1h-1z M35 13h1v1h-1z M36 13h1v1h-1z M9 14h1v1h-1z M10 14h1v1h-1z M11 14h1v1h-1z M13 14h1v1h-1z M16 14h1v1h-1z M19 14h1v1h-1z M21 14h1v1h-1z M24 14h1v1h-1z M26 14h1v1h-1z M27 14h1v1h-1z M28 14h1v1h-1z M30 14h1v1h-1z M33 14h1v1h-1z M35 14h1v1h-1z M5 15h1v1h-1z M11 15h1v1h-1z M12 15h1v1h-1z M15 15h1v1h-1z M16 15h1v1h-1z M18 15h1v1h-1z M20 15h1v1h-1z M21 15h1v1h-1z M22 15h1v1h-1z M24 15h1v1h-1z M25 15h1v1h-1z M27 15h1v1h-1z M28 15h1v1h-1z M30 15h1v1h-1z M35 15h1v1h-1z M4 16h1v1h-1z M5 16h1v1h-1z M6 16h1v1h-1z M9 16h1v1h-1z M10 16h1v1h-1z M11 16h1v1h-1z M17 16h1v1h-1z M18 16h1v1h-1z M19 16h1v1h-1z M22 16h1v1h-1z M24 16h1v1h-1z M25 16h1v1h-1z M28 16h1v1h-1z M30 16h1v1h-1z M31 16h1v1h-1z M33 16h1v1h-1z M35 16h1v1h-1z M36 16h1v1h-1z M6 17h1v1h-1z M7 17h1v1h-1z M8 17h1v1h-1z M11 17h1v1h-1z M14 17h1v1h-1z M17 17h1v1h-1z M20 17h1v1h-1z M23 17h1v1h-1z M26 17h1v1h-1z M27 17h1v1h-1z M31 17h1v1h-1z M34 17h1v1h-1z M4 18h1v1h-1z M5 18h1v1h-1z M6 18h1v1h-1z M8 18h1v1h-1z M10 18h1v1h-1z M11 18h1v1h-1z M12 18h1v1h-1z M13 18h1v1h-1z M18 18h1v1h-1z M20 18h1v1h-1z M22 18h1v1h-1z M23 18h1v1h-1z M25 18h1v1h-1z M26 18h1v1h-1z M27 18h1v1h-1z M29 18h1v1h-1z M30 18h1v1h-1z M31 18h1v1h-1z M32 18h1v1h-1z M33 18h1v1h-1z M34 18h1v1h-1z M35 18h1v1h-1z M4 19h1v1h-1z M7 19h1v1h-1z M11 19h1v1h-1z M12 19h1v1h-1z M16 19h1v1h-1z M17 19h1v1h-1z M21 19h1v1h-1z M22 19h1v1h-1z M23 19h1v1h-1z M24 19h1v1h-1z M25 19h1v1h-1z M27 19h1v1h-1z M28 19h1v1h-1z M29 19h1v1h-1z M30 19h1v1h-1z M7 20h1v1h-1z M9 20h1v1h-1z M10 20h1v1h-1z M13 20h1v1h-1z M15 20h1v1h-1z M16 20h1v1h-1z M18 20h1v1h-1z M19 20h1v1h-1z M21 20h1v1h-1z M22 20h1v1h-1z M24 20h1v1h-1z M25 20h1v1h-1z M26 20h1v1h-1z M28 20h1v1h-1z M30 20h1v1h-1z M32 20h1v1h-1z M34 20h1v1h-1z M35 20h1v1h-1z M8 21h1v1h-1z M9 21h1v1h-1z M11 21h1v1h-1z M12 21h1v1h-1z M14 21h1v1h-1z M16 21h1v1h-1z M18 21h1v1h-1z M20 21h1v1h-1z M21 21h1v1h-1z M25 21h1v1h-1z M26 21h1v1h-1z M27 21h1v1h-1z M33 21h1v1h-1z M34 21h1v1h-1z M36 21h1v1h-1z M5 22h1v1h-1z M6 22h1v1h-1z M7 22h1v1h-1z M9 22h1v1h-1z M10 22h1v1h-1z M15 22h1v1h-1z M16 22h1v1h-1z M17 22h1v1h-1z M18 22h1v1h-1z M19 22h1v1h-1z M22 22h1v1h-1z M24 22h1v1h-1z M25 22h1v1h-1z M27 22h1v1h-1z M28 22h1v1h-1z M29 22h1v1h-1z M31 22h1v1h-1z M33 22h1v1h-1z M35 22h1v1h-1z M6 23h1v1h-1z M7 23h1v1h-1z M8 23h1v1h-1z M11 23h1v1h-1z M15 23h1v1h-1z M16 23h1v1h-1z M17 23h1v1h-1z M18 23h1v1h-1z M20 23h1v1h-1z M23 23h1v1h-1z M24 23h1v1h-1z M25 23h1v1h-1z M28 23h1v1h-1z M31 23h1v1h-1z M35 23h1v1h-1z M36 23h1v1h-1z M4 24h1v1h-1z M5 24h1v1h-1z M9 24h1v1h-1z M10 24h1v1h-1z M12 24h1v1h-1z M13 24h1v1h-1z M15 24h1v1h-1z M17 24h1v1h-1z M18 24h1v1h-1z M20 24h1v1h-1z M25 24h1v1h-1z M28 24h1v1h-1z M30 24h1v1h-1z M32 24h1v1h-1z M33 24h1v1h-1z M4 25h1v1h-1z M5 25h1v1h-1z M6 25h1v1h-1z M8 25h1v1h-1z M11 25h1v1h-1z M14 25h1v1h-1z M15 25h1v1h-1z M17 25h1v1h-1z M18 25h1v1h-1z M22 25h1v1h-1z M23 25h1v1h-1z M24 25h1v1h-1z M26 25h1v1h-1z M27 25h1v1h-1z M30 25h1v1h-1z M31 25h1v1h-1z M33 25h1v1h-1z M35 25h1v1h-1z M6 26h1v1h-1z M7 26h1v1h-1z M10 26h1v1h-1z M14 26h1v1h-1z M15 26h1v1h-1z M18 26h1v1h-1z M19 26h1v1h-1z M21 26h1v1h-1z M22 26h1v1h-1z M24 26h1v1h-1z M25 26h1v1h-1z M27 26h1v1h-1z M29 26h1v1h-1z M32 26h1v1h-1z M34 26h1v1h-1z M35 26h1v1h-1z M6 27h1v1h-1z M7 27h1v1h-1z M8 27h1v1h-1z M11 27h1v1h-1z M14 27h1v1h-1z M16 27h1v1h-1z M17 27h1v1h-1z M19 27h1v1h-1z M20 27h1v1h-1z M21 27h1v1h-1z M25 27h1v1h-1z M26 27h1v1h-1z M27 27h1v1h-1z M29 27h1v1h-1z M31 27h1v1h-1z M4 28h1v1h-1z M5 28h1v1h-1z M8 28h1v1h-1z M9 28h1v1h-1z M10 28h1v1h-1z M12 28h1v1h-1z M13 28h1v1h-1z M15 28h1v1h-1z M16 28h1v1h-1z M17 28h1v1h-1z M18 28h1v1h-1z M21 28h1v1h-1z M23 28h1v1h-1z M24 28h1v1h-1z M25 28h1v1h-1z M28 28h1v1h-1z M29 28h1v1h-1z M30 28h1v1h-1z M31 28h1v1h-1z M32 28h1v1h-1z M33 28h1v1h-1z M34 28h1v1h-1z M35 28h1v1h-1z M36 28h1v1h-1z M12 29h1v1h-1z M13 29h1v1h-1z M15 29h1v1h-1z M17 29h1v1h-1z M18 29h1v1h-1z M19 29h1v1h-1z M20 29h1v1h-1z M22 29h1v1h-1z M27 29h1v1h-1z M28 29h1v1h-1z M32 29h1v1h-1z M34 29h1v1h-1z M36 29h1v1h-1z M4 30h1v1h-1z M5 30h1v1h-1z M6 30h1v1h-1z M7 30h1v1h-1z M8 30h1v1h-1z M9 30h1v1h-1z M10 30h1v1h-1z M12 30h1v1h-1z M13 30h1v1h-1z M14 30h1v1h-1z M18 30h1v1h-1z M19 30h1v1h-1z M21 30h1v1h-1z M24 30h1v1h-1z M26 30h1v1h-1z M28 30h1v1h-1z M30 30h1v1h-1z M32 30h1v1h-1z M33 30h1v1h-1z M35 30h1v1h-1z M4 31h1v1h-1z M10 31h1v1h-1z M14 31h1v1h-1z M16 31h1v1h-1z M17 31h1v1h-1z M18 31h1v1h-1z M21 31h1v1h-1z M22 31h1v1h-1z M23 31h1v1h-1z M25 31h1v1h-1z M26 31h1v1h-1z M28 31h1v1h-1z M32 31h1v1h-1z M4 32h1v1h-1z M6 32h1v1h-1z M7 32h1v1h-1z M8 32h1v1h-1z M10 32h1v1h-1z M12 32h1v1h-1z M14 32h1v1h-1z M17 32h1v1h-1z M22 32h1v1h-1z M23 32h1v1h-1z M24 32h1v1h-1z M28 32h1v1h-1z M29 32h1v1h-1z M30 32h1v1h-1z M31 32h1v1h-1z M32 32h1v1h-1z M33 32h1v1h-1z M35 32h1v1h-1z M36 32h1v1h-1z M4 33h1v1h-1z M6 33h1v1h-1z M7 33h1v1h-1z M8 33h1v1h-1z M10 33h1v1h-1z M14 33h1v1h-1z M15 33h1v1h-1z M17 33h1v1h-1z M20 33h1v1h-1z M23 33h1v1h-1z M25 33h1v1h-1z M29 33h1v1h-1z M30 33h1v1h-1z M31 33h1v1h-1z M32 33h1v1h-1z M34 33h1v1h-1z M4 34h1v1h-1z M6 34h1v1h-1z M7 34h1v1h-1z M8 34h1v1h-1z M10 34h1v1h-1z M13 34h1v1h-1z M14 34h1v1h-1z M17 34h1v1h-1z M20 34h1v1h-1z M21 34h1v1h-1z M22 34h1v1h-1z M23 34h1v1h-1z M28 34h1v1h-1z M30 34h1v1h-1z M31 34h1v1h-1z M32 34h1v1h-1z M4 35h1v1h-1z M10 35h1v1h-1z M14 35h1v1h-1z M15 35h1v1h-1z M16 35h1v1h-1z M17 35h1v1h-1z M18 35h1v1h-1z M21 35h1v1h-1z M22 35h1v1h-1z M23 35h1v1h-1z M24 35h1v1h-1z M25 35h1v1h-1z M26 35h1v1h-1z M28 35h1v1h-1z M33 35h1v1h-1z M4 36h1v1h-1z M5 36h1v1h-1z M6 36h1v1h-1z M7 36h1v1h-1z M8 36h1v1h-1z M9 36h1v1h-1z M10 36h1v1h-1z M12 36h1v1h-1z M13 36h1v1h-1z M16 36h1v1h-1z M19 36h1v1h-1z M21 36h1v1h-1z M24 36h1v1h-1z M25 36h1v1h-1z M26 36h1v1h-1z M27 36h1v1h-1z M28 36h1v1h-1z M30 36h1v1h-1z M33 36h1v1h-1z M36 36h1v1h-1z"/></svg><figcaption>WeChat · <span lang="zh">微信扫一扫</span></figcaption></figure></div>
+<h3>Préparer ma demande</h3><form id="demande"><label for="nom">Nom ou organisation</label><input id="nom" autocomplete="name" required><label for="service">Service recherché</label><select id="service" required><option value="">Choisir un service</option><option>Bourse ou admission</option><option>Achats ou fret</option><option>Partenariat commercial</option><option>Autre demande</option></select><label for="message">Votre projet</label><p id="aide">Décrivez votre besoin et votre ville.</p><textarea id="message" aria-describedby="aide" required></textarea><p>Vous pourrez relire votre demande dans WhatsApp, joindre une photo et appuyer sur Envoyer.</p><div class="actions form-actions"><button type="submit">Ouvrir ma demande dans WhatsApp</button><button type="button" class="secondary" id="copier">Copier ma demande</button></div><p id="resultat" role="status"></p><textarea id="manuel" aria-label="Texte à copier manuellement" readonly hidden></textarea></form></section><footer>
 <strong>AFRO-SINO BUSINESS BRIDGE GROUP SARL</strong>
 <p>Études internationales | Commerce Chine–Afrique | Partenariats</p>
 <p>© <span id="annee"></span> Tous droits réservés.</p>
 </footer>
 <script>
-document.getElementById("annee").textContent=new Date().getFullYear();
-document.getElementById("demande").onsubmit=async function(e){
-e.preventDefault();
-const texte="Nom : "+document.getElementById("nom").value+
-"\nEmail : "+document.getElementById("email").value+
-"\nService : "+document.getElementById("service").value+
-"\nMessage : "+document.getElementById("message").value;
-try{
-await navigator.clipboard.writeText(texte);
-document.getElementById("resultat").textContent="Demande copiée. Collez-la dans votre messagerie pour l'envoyer.";
-}catch(err){
-document.getElementById("resultat").textContent="Copie automatique indisponible. Veuillez copier les informations du formulaire manuellement.";
-}
-};
-</script>
-</body>
-</html>
+const el=id=>document.getElementById(id);
+el('annee').textContent=new Date().getFullYear();
+const hints={'Bourse ou admission':'Précisez votre niveau actuel, la filière souhaitée et le financement envisagé.','Achats ou fret':'Indiquez le produit, la quantité et la ville de livraison. Pour un envoi, précisez aussi le poids ou les dimensions si vous les connaissez.','Partenariat commercial':'Présentez votre entreprise, votre ville, votre activité et la coopération souhaitée.'};
+function hint(){el('aide').textContent=hints[el('service').value]||'Décrivez votre besoin et votre ville.';}
+el('service').addEventListener('change',hint);
+document.querySelectorAll('[data-service]').forEach(a=>a.addEventListener('click',()=>{el('service').value=a.dataset.service;hint();}));
+function message(){return ['Bonjour Afro-Sino,','Nom ou organisation : '+el('nom').value.trim(),'Service : '+el('service').value,'Projet : '+el('message').value.trim()].join('\n');}
+el('demande').addEventListener('submit',e=>{e.preventDefault();location.assign('https://wa.me/8615623708723?text='+encodeURIComponent(message()));});
+el('copier').addEventListener('click',async()=>{if(!el('demande').reportValidity())return;const value=message();try{await navigator.clipboard.writeText(value);el('manuel').hidden=true;el('resultat').textContent='Demande copiée.';}catch{el('manuel').value=value;el('manuel').hidden=false;el('manuel').select();el('resultat').textContent='Sélectionnez et copiez le texte ci-dessous.';}});
+</script></body></html>
