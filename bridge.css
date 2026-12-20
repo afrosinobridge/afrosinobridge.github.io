@@ -59,3 +59,8 @@ details{margin:12px 0}
 summary{cursor:pointer;font-weight:650}
 @media(max-width:940px){.nav{order:3;width:100%;gap:9px 17px;padding-bottom:6px}.nav a{font-size:13px}header{gap:8px}.tiles{gap:10px}.tiles article{padding:16px}.products{grid-template-columns:1fr}}
 @media(max-width:760px){.hero,.split,.tiles{grid-template-columns:1fr;gap:0}.tiles,.split{gap:20px}.hero figure{min-height:0;aspect-ratio:1.8}.copy{padding:30px 5%}.copy p{font-size:16px}header img{width:78px}section{padding:34px 0}.panel{padding:16px}.hero figcaption{padding:28px 16px 12px}.nav{justify-content:space-between}.buttons{gap:8px}.btn{padding:12px}.gallery h2{overflow-wrap:anywhere}}
+
+.gallery small{display:block;margin-top:5px;letter-spacing:normal;text-transform:none;font-weight:400;color:#435970;font-size:13px}
+.gallery figure{min-width:0}
+.gallery section,.panel,.split>*,.tiles>*{min-width:0;overflow-wrap:anywhere}
+@media(max-width:480px){.hero figure{aspect-ratio:1.55}.nav{gap:8px 10px}.nav a{font-size:12px}.gallery section div:has(>figure){grid-template-columns:1fr}}
